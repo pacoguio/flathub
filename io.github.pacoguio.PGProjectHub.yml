@@ -21,4 +21,4 @@ modules:
       - type: git
         url: https://github.com/pacoguio/pg-project-hub.git
         tag: v1.3.0
-        commit: ce768ab760677169dbd9bf5bf0c684e67fe237a4
+        commit: 52d04acbc3b6d3130aff6e877a52680121679633
